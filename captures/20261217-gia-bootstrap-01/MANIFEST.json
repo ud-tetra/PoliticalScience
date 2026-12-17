@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "capture_id": "20261217-gia-bootstrap-01",
+  "session": "20261217-gia-bootstrap-01",
+  "created_at": "2026-12-17T21:43:10Z",
+  "scope": "Historical project artifacts, method freezes and replay packages; no scoring/re-scoring; review views not independent data",
+  "source_revision": "2647387513c401bdc74692dba11a637b47f21877",
+  "verification_scope": "Original bytes SHA-256; ZIP member SHA-256; no independent source reacquisition, empirical validation or new case scoring",
+  "claim_promotion": 0,
+  "supersedes": [],
+  "files": [
+    {
+      "path": "files/M05/M05_Full_Administration_Reconciliation.csv",
+      "sha256": "a54f47b11f7392ec5b2c6b9efba4af70ff7c7417720bca70d75cf8f7d6a59b28",
+      "bytes": 935,
+      "provenance": "GIA P100.2 saved generated artifact; official DOJ source scope in historical receipt",
+      "status": "PASS_SCOPED_RECONCILIATION_PARTIAL",
+      "supersedes": []
+    },
+    {
+      "path": "files/M05/M05_Matched_697_Window_and_Term_Counts.csv",
+      "sha256": "43471a23ee374a7143ef0bb36dbecefb0a59930253b0d7acd8d422286dffd5ed",
+      "bytes": 1751,
+      "provenance": "GIA P100.2 saved generated artifact; official DOJ source scope in historical receipt",
+      "status": "PASS_SCOPED_RECONCILIATION_PARTIAL",
+      "supersedes": []
+    },
+    {
+      "path": "files/M05/M05_P100_2_Clemency_Baseline_Receipt.md",
+      "sha256": "5d12c526f1f7155b6814ada2dc7b57a1f52b5413eb7fb8abde087708303aaee0",
+      "bytes": 8269,
+      "provenance": "GIA P100.2 saved generated artifact; official DOJ source scope in historical receipt",
+      "status": "PASS_SCOPED_RECONCILIATION_PARTIAL",
+      "supersedes": []
+    },
+    {
+      "path": "files/M05/M05_P100_2_Clemency_Replay_v0.1.zip",
+      "sha256": "fa502efa4301a7681b2d45d219565b02d9b6e29d0efb7d23d42634f189b53086",
+      "bytes": 42058,
+      "provenance": "GIA P100.2 saved generated artifact; official DOJ source scope in historical receipt",
+      "status": "PASS_SCOPED_RECONCILIATION_PARTIAL",
+      "supersedes": []
+    },
+    {
+      "path": "files/M05/M05_Supplemental_Group_and_Proclamation_Register.csv",
+      "sha256": "ceb1b15ae80ea6136ad4b4d37106e69844de232546e6f4d11e5148c911ea24c4",
+      "bytes": 2234,
+      "provenance": "GIA P100.2 saved generated artifact; official DOJ source scope in historical receipt",
+      "status": "PASS_SCOPED_RECONCILIATION_PARTIAL",
+      "supersedes": []
+    },
+    {
+      "path": "files/M07/G05_P100_1_Independent_Comparison_v0.1.zip",
+      "sha256": "faafb0b47ba1cf95c3e64b1670cd08dbcda0101a0930f597545dd7a192bcd887",
+      "bytes": 10349,
+      "provenance": "GIA P100/P100.1 saved generated artifact; V-Dem/OWID provenance as stated in historical receipt",
+      "status": "PROVENANCE_OPEN",
+      "supersedes": []
+    },
+    {
+      "path": "files/M07/G05_P100_1_Provenance_Receipt.md",
+      "sha256": "06b01bb1ab5d9443473d817372c6c0dd74b93b1a68eb64a86d44e9296624c5c2",
+      "bytes": 3159,
+      "provenance": "GIA P100/P100.1 saved generated artifact; V-Dem/OWID provenance as stated in historical receipt",
+      "status": "PROVENANCE_OPEN",
+      "supersedes": []
+    },
+    {
+      "path": "files/M07/G05_P100_Source_Receipt.md",
+      "sha256": "04af602c9b902fae5ee1d618060023b20068708c01a7901738a81b60f9cc33a1",
+      "bytes": 4113,
+      "provenance": "GIA P100/P100.1 saved generated artifact; V-Dem/OWID provenance as stated in historical receipt",
+      "status": "PROVENANCE_OPEN",
+      "supersedes": []
+    },
+    {
+      "path": "files/M07/G05_VDem_v16_Replay_v0.1.zip",
+      "sha256": "d79e10436c6938d383d8aee5b85840c58d3fbad1626b740581a2dfe174d806af",
+      "bytes": 11618,
+      "provenance": "GIA P100/P100.1 saved generated artifact; V-Dem/OWID provenance as stated in historical receipt",
+      "status": "PROVENANCE_OPEN",
+      "supersedes": []
+    },
+    {
+      "path": "files/M07/G05_VDem_v16_USA_Executive_Corruption_1969-2025.csv",
+      "sha256": "4a9f9a300b2d27295cd004615841ff1bd7ee0ce240cd0e520f2b6bacb6a8371f",
+      "bytes": 2503,
+      "provenance": "GIA P100/P100.1 saved generated artifact; V-Dem/OWID provenance as stated in historical receipt",
+      "status": "PROVENANCE_OPEN",
+      "supersedes": []
+    },
+    {
+      "path": "files/governance/GIA_v0.5_Corruption_Criteria_Freeze.md",
+      "sha256": "7ccbdc4867a57897fb7ef7475dc3d5757bc432c07b503c989402a212c495fcaf",
+      "bytes": 25215,
+      "provenance": "GIA frozen versioned project method; original workspace artifact",
+      "status": "FROZEN_METHOD_TARGET_EXPOSED",
+      "supersedes": []
+    },
+    {
+      "path": "files/governance/GIA_v0.6_Baseline_and_Pattern_Freeze.md",
+      "sha256": "fc2f8f078c8c8df5d1683740f444116c97cc96889aabbb3d6a2d5f73ac67b295",
+      "bytes": 16320,
+      "provenance": "GIA frozen versioned project method; original workspace artifact",
+      "status": "FROZEN_METHOD_TARGET_EXPOSED",
+      "supersedes": []
+    },
+    {
+      "path": "files/governance/GIA_v0.6_M03_M06_Domain_Baseline_Freeze_v0.1.md",
+      "sha256": "7ec8d3f29cc62d8bf82b463475fc07d0589033410aa4693210f33c1a94743c67",
+      "bytes": 40092,
+      "provenance": "GIA frozen versioned project method; original workspace artifact",
+      "status": "FROZEN_METHOD_TARGET_EXPOSED",
+      "supersedes": []
+    },
+    {
+      "path": "files/governance/GIA_v0.6_M03_M06_Measurement_Registry_v0.1.csv",
+      "sha256": "76980272c98c0e6603f2f6d57a0acf2a337fb79e55d54fe44991386c85289b92",
+      "bytes": 4052,
+      "provenance": "GIA frozen versioned project method; original workspace artifact",
+      "status": "FROZEN_METHOD_TARGET_EXPOSED",
+      "supersedes": []
+    },
+    {
+      "path": "files/replay_views/G05_P100_1_Independent_Comparison_v0.1/SHA256SUMS",
+      "sha256": "92f3390e18588a06f650f77b885a8b4577096348b166cd7e5f50b618e2632e26",
+      "bytes": 473,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M07/G05_P100_1_Independent_Comparison_v0.1.zip",
+      "archive_member": "SHA256SUMS"
+    },
+    {
+      "path": "files/replay_views/G05_P100_1_Independent_Comparison_v0.1/compare_v16.py",
+      "sha256": "30163ad62448686dc06ed453141b5b045da8a4ecd19d59016e8c254d2149943d",
+      "bytes": 5201,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M07/G05_P100_1_Independent_Comparison_v0.1.zip",
+      "archive_member": "compare_v16.py"
+    },
+    {
+      "path": "files/replay_views/G05_P100_1_Independent_Comparison_v0.1/test_synthetic.py",
+      "sha256": "6592a0c89eae349c6b0e2917f9b88740f2ac344c6e5e4b57a2cf12eeaa1c6726",
+      "bytes": 1483,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M07/G05_P100_1_Independent_Comparison_v0.1.zip",
+      "archive_member": "test_synthetic.py"
+    },
+    {
+      "path": "files/replay_views/G05_VDem_v16_Replay_v0.1/SHA256SUMS",
+      "sha256": "4511baad2d91a3088453353f9858c6559aa521195e09e2eb18f50aef7cf5eb4f",
+      "bytes": 452,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M07/G05_VDem_v16_Replay_v0.1.zip",
+      "archive_member": "SHA256SUMS"
+    },
+    {
+      "path": "files/replay_views/G05_VDem_v16_Replay_v0.1/replay.py",
+      "sha256": "8e0fcffd7bba4be86b7555f63e51d00a12f5f4aee9efb18bc81207ab2f7795c9",
+      "bytes": 2039,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M07/G05_VDem_v16_Replay_v0.1.zip",
+      "archive_member": "replay.py"
+    },
+    {
+      "path": "files/replay_views/G05_VDem_v16_Replay_v0.1/result.json",
+      "sha256": "ec2434d1eea167de764019de6abaf2c587c85cd6433daed4124984c7f6d7bb93",
+      "bytes": 670,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M07/G05_VDem_v16_Replay_v0.1.zip",
+      "archive_member": "result.json"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/PRE_REPLAY_SHA256SUMS",
+      "sha256": "2be1e11d4713533ec3cb3032f3c55fce9b14090a339582d9f4815e50fafb6ae3",
+      "bytes": 259,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "PRE_REPLAY_SHA256SUMS"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/SHA256SUMS",
+      "sha256": "158f8e1443ffac7eaa8eb75b92ba761e27673b309c16ddaddd786dcba06c46a5",
+      "bytes": 1151,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "SHA256SUMS"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/classifier.py",
+      "sha256": "36383a946d68f60fae9c5d3d8daae5ff4d7dca15e153226a1cff8bcc0ef62edf",
+      "bytes": 4072,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "classifier.py"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/make_fixtures.py",
+      "sha256": "25e1e9ad78070bfe66e85195b076716fb59dc26f830511715e0eb51aafa4b1ad",
+      "bytes": 6944,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "make_fixtures.py"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/replay.py",
+      "sha256": "5eac5f63c061b5b36d5651407f1168b382109849e2788033e44d93f3da1db130",
+      "bytes": 6176,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "replay.py"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/replay_first_attempt.py",
+      "sha256": "8ad6f91f15d02fbee4ffcb929be16071a2c3441f39f1804c625ac9a3ff9c141c",
+      "bytes": 6094,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "replay_first_attempt.py"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/replay_receipt.json",
+      "sha256": "a60479f11b2d6f68a772bcb79f81f4b3ed21c3642c015e028c67089abe74bf8d",
+      "bytes": 944,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "replay_receipt.json"
+    },
+    {
+      "path": "files/replay_views/GIA_v0.6_P100_Synthetic_Validation_Replay/replay_receipt_first_attempt_FAIL.json",
+      "sha256": "557ef4fafe9bceae9323ffaa2f7fd77b37951d18b78b1b40f3250b82f5cf13de",
+      "bytes": 6175,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "archive_member": "replay_receipt_first_attempt_FAIL.json"
+    },
+    {
+      "path": "files/replay_views/M05_P100_2_Clemency_Replay_v0.1/SHA256SUMS",
+      "sha256": "872d3b4953868c1b9c91876f3d0dbca4bcaaf41d606f6572359f4e431a735faf",
+      "bytes": 1077,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M05/M05_P100_2_Clemency_Replay_v0.1.zip",
+      "archive_member": "SHA256SUMS"
+    },
+    {
+      "path": "files/replay_views/M05_P100_2_Clemency_Replay_v0.1/extract_m05.py",
+      "sha256": "563d8db8e417e7a653b75f1cbdbc66183dcbf5a5e3e180f1bd89ac2391ac5fe4",
+      "bytes": 7117,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M05/M05_P100_2_Clemency_Replay_v0.1.zip",
+      "archive_member": "extract_m05.py"
+    },
+    {
+      "path": "files/replay_views/M05_P100_2_Clemency_Replay_v0.1/extraction_receipt.json",
+      "sha256": "eb998d72ef8c471e78b32ba438e873bb603bea91a307fd64907f351f16d068ed",
+      "bytes": 4074,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M05/M05_P100_2_Clemency_Replay_v0.1.zip",
+      "archive_member": "extraction_receipt.json"
+    },
+    {
+      "path": "files/replay_views/M05_P100_2_Clemency_Replay_v0.1/source_manifest.json",
+      "sha256": "b3a6f497520b6a8b193a17482ff810ee7cafd9368b2782433270bb66540e5630",
+      "bytes": 8670,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M05/M05_P100_2_Clemency_Replay_v0.1.zip",
+      "archive_member": "source_manifest.json"
+    },
+    {
+      "path": "files/replay_views/M05_P100_2_Clemency_Replay_v0.1/summarize_m05.py",
+      "sha256": "7c1482850522d6c8b5d69ed25e35881ea11b93e7c7c8d835c754a82191d45877",
+      "bytes": 5043,
+      "provenance": "Exact member bytes copied from original archived project replay ZIP",
+      "status": "ARCHIVED_VIEW_NOT_INDEPENDENT",
+      "supersedes": [],
+      "archive_path": "files/M05/M05_P100_2_Clemency_Replay_v0.1.zip",
+      "archive_member": "summarize_m05.py"
+    },
+    {
+      "path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Receipt.md",
+      "sha256": "7666341afa5dd60771c55ecd09bb2b08b99648edb4a5a7de2196d41080244e05",
+      "bytes": 9188,
+      "provenance": "GIA P100 synthetic replay original workspace artifact",
+      "status": "PASS_SCOPED_HISTORICAL_CONSTRUCTOR_ONLY",
+      "supersedes": []
+    },
+    {
+      "path": "files/synthetic/GIA_v0.6_P100_Synthetic_Validation_Replay.zip",
+      "sha256": "219ae130959495ae2cc59f77c172efad4c4b09d3290f23cfc9a8a1c68e9c43a5",
+      "bytes": 43510,
+      "provenance": "GIA P100 synthetic replay original workspace artifact",
+      "status": "PASS_SCOPED_HISTORICAL_CONSTRUCTOR_ONLY",
+      "supersedes": []
+    }
+  ]
+}

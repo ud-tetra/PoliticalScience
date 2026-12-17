@@ -1,0 +1,7 @@
+# Attribution and public-source reuse
+
+V-Dem data and extracted series retain attribution and CC BY-SA 4.0 stated by the acquisition receipt; DOI 10.23696/vdemds26. See M07 source receipt for full citation, provider and codebook links, extraction scope and uncertainty. For reuse, cite the publisher and retain the same license for the covered data/adaptations. OWID is a redistributor, a cross-check of transport not independent measurement. Raw provider responses capture retrieval provenance, not an independent official dataset distribution; official full v16 ZIP remains unavailable.
+
+DOJ clemency archive reproduces published federal-source aggregate/date-only records and normalized statistics; no names or conviction details are included in the dated observation CSV. Preserve source provenance and source-access limits. Reuters finding appears as a limited attributed reported benchmark, not reproduced full text, replicated research or independently established count.
+
+Frozen historical artifacts are byte-preserved including noncredential opaque internal lineage identifiers already embedded in original receipts. They confer no access to private files and are not necessary for GitHub navigation. Do not publish transfer tokens, signed links, raw private notebook exports or unrelated user files. No general repository-wide source license has been assumed; owner may adopt a code/document license separately. Third-party rights remain intact.

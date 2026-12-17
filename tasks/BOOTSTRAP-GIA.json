@@ -1,0 +1,9 @@
+{
+  "task":"BOOTSTRAP-GIA",
+  "priority":100,
+  "status":"CONSTRUCTOR_READY_FOR_INDEPENDENT_REVIEW",
+  "goal":"Initialize UD-style multi-AI project governance and capture existing GIA v0.5-v0.6 methods and P100 artifacts immutably.",
+  "scope":"Repository bootstrap and evidence migration only; no new case scoring or historical comparison.",
+  "acceptance":"Original selected bytes and provenance preserved; manifest and package member checks pass; independent review and human-authorized integration before subsequent live acquisition.",
+  "claim_promotion":0
+}

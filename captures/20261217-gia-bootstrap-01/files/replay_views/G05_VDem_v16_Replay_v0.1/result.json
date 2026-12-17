@@ -1,0 +1,30 @@
+{
+  "scope": "annual USA estimates; not matched 697-day windows",
+  "rows": 57,
+  "source_version_as_reported": "v16",
+  "source_release_date": "2026-03",
+  "retrieved_at": "2026-12-17T20:32:07.374Z",
+  "change_2024_to_2025": "0.031",
+  "prior_years_above_2025": [
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "prior_years_equal_2025": [
+    1969
+  ],
+  "peak_year": 2017,
+  "peak_estimate": "0.14",
+  "year_2026": "MISSING_NOT_ZERO",
+  "metadata_warnings": [
+    "live `Data release` line differs from the embedded snapshot: live `5-17.` vs snapshot `5-16.`"
+  ],
+  "crosscheck": "NOT_CORROBORATED",
+  "G05": "OPEN"
+}

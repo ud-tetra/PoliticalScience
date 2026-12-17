@@ -1,0 +1,3 @@
+# Preserve immutable captured bytes (including original line endings).
+captures/** -text
+*.zip binary
