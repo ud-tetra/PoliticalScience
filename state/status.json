@@ -1,0 +1,18 @@
+{
+  "schema_version":1,
+  "snapshot":"2026-12-17",
+  "framework":"GIA v0.6",
+  "integrity_baseline":"PRIMARY_ABSOLUTE",
+  "historical_context":"SECONDARY_NON_NORMATIVE",
+  "target_exposure":"TARGET_EXPOSED",
+  "G05":"OPEN",
+  "PATTERN":"OPEN",
+  "S01":"OPEN",
+  "CLAIM_PROMOTION":0,
+  "aggregate_ranking":"PROHIBITED",
+  "live_case_scoring":"NOT_STARTED",
+  "independent_review":"OPEN",
+  "M05_A":"RECONCILIATION_PARTIAL",
+  "M07":"PROVENANCE_OPEN",
+  "next_task":"P100.4"
+}

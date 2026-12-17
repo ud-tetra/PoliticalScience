@@ -1,0 +1,209 @@
+[
+  {
+    "filename": "clemency-recipients.md",
+    "url": "https://www.justice.gov/pardon/clemency-recipients",
+    "modified": "2025-11-17T15:49:35-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 2755,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "clemency-statistics.md",
+    "url": "https://www.justice.gov/pardon/clemency-statistics",
+    "modified": "2025-01-23T15:30:36-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 22830,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "clemency-grants-president-donald-j-trump-2025-present.md",
+    "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present",
+    "modified": "2026-12-14T13:00:05-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 76792,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-joseph-biden-2021-2025.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-joseph-biden-2021-2025",
+    "modified": "2026-05-14T08:39:31-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 24151,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-joseph-biden-2021-2025.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-joseph-biden-2021-2025",
+    "modified": "2025-07-09T16:04:53-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 62176,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-donald-j-trump-2017-2021.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-donald-j-trump-2017-2021",
+    "modified": "2024-10-23T08:20:09-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 52693,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-donald-j-trump-2017-2021.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-donald-j-trump-2017-2021",
+    "modified": "2021-04-28T14:35:17-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 41789,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-barack-h-obama-2009-2017.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-barack-h-obama-2009-2017",
+    "modified": "2021-04-28T14:23:39-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 55853,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-barack-h-obama-2009-2017.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-barack-h-obama-2009-2017",
+    "modified": "2024-11-20T10:55:46-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 899824,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-george-w-bush-2001-2009.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-george-w-bush-2001-2009",
+    "modified": "2021-04-28T15:38:23-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 29359,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-george-w-bush-2001-2009.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-george-w-bush-2001-2009",
+    "modified": "2021-04-28T15:40:06-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 7326,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-william-j-clinton-1993-2001.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-william-j-clinton-1993-2001",
+    "modified": "2021-04-28T15:41:33-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 56087,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-william-j-clinton-1993-2001.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-william-j-clinton-1993-2001",
+    "modified": "2021-04-28T15:44:21-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 47059,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-george-h-w-bush-1989-1993.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-george-h-w-bush-1989-1993",
+    "modified": "2021-04-28T15:46:03-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 9500,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-george-h-w-bush-1989-1993.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-george-h-w-bush-1989-1993",
+    "modified": "2021-04-28T15:47:24-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 1525,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-ronald-reagan-1981-1989.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-ronald-reagan-1981-1989",
+    "modified": "2024-03-07T14:39:29-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 17666,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-ronald-reagan-1981-1989.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-ronald-reagan-1981-1989",
+    "modified": "2017-09-01T10:39:52-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 697,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-jimmy-carter-1977-1981.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-jimmy-carter-1977-1981",
+    "modified": "2017-12-08T09:09:52-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 36845,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-jimmy-carter-1977-1981.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-jimmy-carter-1977-1981",
+    "modified": "2017-12-08T09:13:05-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 1596,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-gerald-ford-1974-1977.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-gerald-ford-1974-1977",
+    "modified": "2018-01-12T09:26:34-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 19036,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-gerald-ford-1974-1977.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-gerald-ford-1974-1977",
+    "modified": "2018-01-12T09:28:59-05:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 1265,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "pardons-granted-president-richard-nixon-1969-1974.md",
+    "url": "https://www.justice.gov/pardon/pardons-granted-president-richard-nixon-1969-1974",
+    "modified": "2017-07-05T09:43:45-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 42627,
+    "format": "Firecrawl normalized markdown; final newline added"
+  },
+  {
+    "filename": "commutations-granted-president-richard-nixon-1969-1974.md",
+    "url": "https://www.justice.gov/pardon/commutations-granted-president-richard-nixon-1969-1974",
+    "modified": "2017-07-05T11:07:54-04:00",
+    "http_status": 200,
+    "retrieval_date": "2026-12-17",
+    "markdown_chars": 2911,
+    "format": "Firecrawl normalized markdown; final newline added"
+  }
+]

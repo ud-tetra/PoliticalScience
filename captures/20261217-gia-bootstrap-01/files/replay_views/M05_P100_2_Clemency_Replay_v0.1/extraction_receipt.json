@@ -1,0 +1,90 @@
+{
+  "sources": [
+    {
+      "source": "clemency-grants-president-donald-j-trump-2025-present.md",
+      "sha256_normalized_markdown": "3da9706b4b935cf5d2c6c5c9ca4fd5081d37737ecdd76c275de81063283c3210"
+    },
+    {
+      "source": "commutations-granted-president-barack-h-obama-2009-2017.md",
+      "sha256_normalized_markdown": "a2b5d58af58ea33914abaaac6ad05af6dbec5d262d9faf3dc3de06a9957c5bf5"
+    },
+    {
+      "source": "commutations-granted-president-donald-j-trump-2017-2021.md",
+      "sha256_normalized_markdown": "8ae23707b495c87c3ae05758a9a7605f37d5106a49c6c4f7857d16d3d47c7341"
+    },
+    {
+      "source": "commutations-granted-president-george-h-w-bush-1989-1993.md",
+      "sha256_normalized_markdown": "30da4699b79a6e5ea4087a9d6a91096c8767259b3674e4b611905eb551e5f766"
+    },
+    {
+      "source": "commutations-granted-president-george-w-bush-2001-2009.md",
+      "sha256_normalized_markdown": "3c7870a18c6728cc79dc6c23d279aa5ccf5e7ee2f1e849f0d8d0fcc44afa6ce2"
+    },
+    {
+      "source": "commutations-granted-president-gerald-ford-1974-1977.md",
+      "sha256_normalized_markdown": "28e7d573121217ac35812a3592e487fc4b7ac5afef1e22f5bb863e3a05df040d"
+    },
+    {
+      "source": "commutations-granted-president-jimmy-carter-1977-1981.md",
+      "sha256_normalized_markdown": "8a5a8e9b25ad8c8db106716d0ee943bbb67888e280fc45b9d6a44f96a90bc0f8"
+    },
+    {
+      "source": "commutations-granted-president-joseph-biden-2021-2025.md",
+      "sha256_normalized_markdown": "cd77c154de3be8f1467149e473a891a6aead272c65551a4bbfcbc39a8c0aee01"
+    },
+    {
+      "source": "commutations-granted-president-richard-nixon-1969-1974.md",
+      "sha256_normalized_markdown": "9a341e6f9c48b88eb3ebb9bf0d905edfae9cbdca2c06b19e9ebc62b644adea47"
+    },
+    {
+      "source": "commutations-granted-president-ronald-reagan-1981-1989.md",
+      "sha256_normalized_markdown": "8a9b630fecd345a4f5ad4a88dd60f369021de197e2e8bb86cf3c5f53bc4b320c"
+    },
+    {
+      "source": "commutations-granted-president-william-j-clinton-1993-2001.md",
+      "sha256_normalized_markdown": "f41dbf96732293232d2b72016f43fd68a53677eeac41a8c51080c3a952ae015c"
+    },
+    {
+      "source": "pardons-granted-president-barack-h-obama-2009-2017.md",
+      "sha256_normalized_markdown": "4aea21350932faacf383415f7c66c7e9f321cee9c75d8dfbbd97d94f0ac36be8"
+    },
+    {
+      "source": "pardons-granted-president-donald-j-trump-2017-2021.md",
+      "sha256_normalized_markdown": "d890303d0fc1e17a155c5e0ce2833ca0803219545e15b8cc26466697497ab9f8"
+    },
+    {
+      "source": "pardons-granted-president-george-h-w-bush-1989-1993.md",
+      "sha256_normalized_markdown": "22380e35fcc81072be61f987cf409f43d459b2f10f3f5d059a05d360623403ef"
+    },
+    {
+      "source": "pardons-granted-president-george-w-bush-2001-2009.md",
+      "sha256_normalized_markdown": "8831cef7a800ff0eb3c11857b44a3084b6fa874d2ac6371d001c9692fbb1a21d"
+    },
+    {
+      "source": "pardons-granted-president-gerald-ford-1974-1977.md",
+      "sha256_normalized_markdown": "778e8e367e0aecc8d49c02b3240b598d76770cd0361395b9a8a007ad45f9eae7"
+    },
+    {
+      "source": "pardons-granted-president-jimmy-carter-1977-1981.md",
+      "sha256_normalized_markdown": "35b7ad68f66ffc9a53c33c7e5051da1bae2977d3ebaa68e3c8b3f9f49405e51f"
+    },
+    {
+      "source": "pardons-granted-president-joseph-biden-2021-2025.md",
+      "sha256_normalized_markdown": "a4dba54648f52b53f9d40cb9aae083098d6f9c6677ab597613ce4fbf230e0792"
+    },
+    {
+      "source": "pardons-granted-president-richard-nixon-1969-1974.md",
+      "sha256_normalized_markdown": "5ccb45a5ab57550f15dff0fc72a94334eebc21434219c5881cb39b659ed5be8e"
+    },
+    {
+      "source": "pardons-granted-president-ronald-reagan-1981-1989.md",
+      "sha256_normalized_markdown": "b069ad9d36f5dcae8203d511fd5c40040902f3869d6b70846144604f2103c9fa"
+    },
+    {
+      "source": "pardons-granted-president-william-j-clinton-1993-2001.md",
+      "sha256_normalized_markdown": "badc7b81688bd348edf9a36ec1e5591d0910a58e5787adeaddde404b5253e011"
+    }
+  ],
+  "warnings": [],
+  "observations": 5547
+}

@@ -1,0 +1,11 @@
+{
+  "task":"P100.4",
+  "priority":100,
+  "status":"BLOCKED_PENDING_BOOTSTRAP_INTEGRATION",
+  "goal":"Enumerate historical statutory OIG office-day and scheduled reporting obligation frames; verify contemporaneous office/rule/committee succession and coverage before any M03/M06 case scoring.",
+  "dependencies":["BOOTSTRAP-GIA independent review and integration","GIA v0.5 A-E, v0.6 B/P criteria and M03/M06 domain freeze"],
+  "owned_paths":["sessions/<unique-session>/","captures/<unique-session-run>/","events/<unique-id>.json"],
+  "deliverables":["OFFICE_VERSION and RULE_VERSION rosters with effective date, exception and source locator","FRAME and coverage/denominator registry, including unavailable records and counterevidence","Predeclared synthetic domain fixture/oracle plus replay receipt; historical and party label swaps","Independent method review and scoped handoff; no live case scoring"],
+  "acceptance":"Verify enumerability and law applicability; distinguish triggered vs scheduled obligations, transmission vs posting, known vs unseen opportunities; preserve unresolved gaps. No new corruption or pattern finding.",
+  "claim_promotion":0
+}

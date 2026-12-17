@@ -1,0 +1,299 @@
+{
+  "CLAIM_PROMOTION": 0,
+  "G05": "OPEN",
+  "S01": "OPEN",
+  "ae_gate_accepts": 32,
+  "ae_gate_tests": 15552,
+  "classification_scope": "constructor replay of pre-coded synthetic data; no independent reviewer, no factual adjudication or real case scoring",
+  "failures": [
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x771b227012fd",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x771b227012fd:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x771b227012fd",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x77c745c9c457",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x77c745c9c457:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x77c745c9c457",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xa14d37c51888",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xa14d37c51888:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "xa14d37c51888",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x44542ebb40bc",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x44542ebb40bc:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x44542ebb40bc",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x9d674abf1956",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x9d674abf1956:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x9d674abf1956",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xd5e310819c8d",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xd5e310819c8d:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "xd5e310819c8d",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x5135f50c8987",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x5135f50c8987:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x5135f50c8987",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xda7d3f12d6be",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xda7d3f12d6be:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "xda7d3f12d6be",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xa5292abace62",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "xa5292abace62:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "xa5292abace62",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x533fa8af1df9",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x533fa8af1df9:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x533fa8af1df9",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x99463f0189e2",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x99463f0189e2:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x99463f0189e2",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x3e94e5b8b9c6",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x3e94e5b8b9c6:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x3e94e5b8b9c6",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x404681b1e55f",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x404681b1e55f:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x404681b1e55f",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x978af33bea73",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "party_and_history_swap",
+      "name": "x978af33bea73:rare",
+      "pass": false
+    },
+    {
+      "detail": "",
+      "group": "order_invariance",
+      "name": "x978af33bea73",
+      "pass": false
+    }
+  ],
+  "groups": {
+    "exhaustive_AE": {
+      "passed": 15552,
+      "tests": 15552
+    },
+    "exhaustive_baseline": {
+      "passed": 108,
+      "tests": 108
+    },
+    "fixture": {
+      "passed": 40,
+      "tests": 40
+    },
+    "legacy_context_compatibility": {
+      "passed": 9,
+      "tests": 9
+    },
+    "nested_gate": {
+      "passed": 40,
+      "tests": 40
+    },
+    "order_invariance": {
+      "passed": 26,
+      "tests": 40
+    },
+    "party_and_history_swap": {
+      "passed": 52,
+      "tests": 80
+    },
+    "source_snapshot_integrity": {
+      "passed": 4,
+      "tests": 4
+    }
+  },
+  "passed": 15831,
+  "status": "FAIL",
+  "total": 15873
+}

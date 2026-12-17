@@ -1,0 +1,1 @@
+{"schema_version":1,"capture_id":"<unique>","session":"<unique-session>","scope":null,"created_at":"<UTC>","source_revision":null,"verification_scope":null,"claim_promotion":0,"supersedes":[],"files":[{"path":"files/<filename>","sha256":"<sha256>","bytes":0,"provenance":null,"status":"OPEN","supersedes":[]}]}

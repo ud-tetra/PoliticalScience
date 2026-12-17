@@ -1,0 +1,46 @@
+{
+  "CLAIM_PROMOTION": 0,
+  "G05": "OPEN",
+  "S01": "OPEN",
+  "ae_gate_accepts": 32,
+  "ae_gate_tests": 15552,
+  "classification_scope": "constructor replay of pre-coded synthetic data; no independent reviewer, no factual adjudication or real case scoring",
+  "failures": [],
+  "groups": {
+    "exhaustive_AE": {
+      "passed": 15552,
+      "tests": 15552
+    },
+    "exhaustive_baseline": {
+      "passed": 108,
+      "tests": 108
+    },
+    "fixture": {
+      "passed": 40,
+      "tests": 40
+    },
+    "legacy_context_compatibility": {
+      "passed": 9,
+      "tests": 9
+    },
+    "nested_gate": {
+      "passed": 40,
+      "tests": 40
+    },
+    "order_invariance": {
+      "passed": 40,
+      "tests": 40
+    },
+    "party_and_history_swap": {
+      "passed": 80,
+      "tests": 80
+    },
+    "source_snapshot_integrity": {
+      "passed": 4,
+      "tests": 4
+    }
+  },
+  "passed": 15873,
+  "status": "PASS_SCOPED",
+  "total": 15873
+}

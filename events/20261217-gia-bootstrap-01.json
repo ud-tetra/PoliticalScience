@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "event_id": "20261217-gia-bootstrap-01",
+  "type": "BOOTSTRAP_CAPTURE_PROPOSED",
+  "created_at": "2026-12-17T21:43:10Z",
+  "session": "20261217-gia-bootstrap-01",
+  "source_revision": "2647387513c401bdc74692dba11a637b47f21877",
+  "manifest": "captures/20261217-gia-bootstrap-01/MANIFEST.json",
+  "session_record": "sessions/20261217-gia-bootstrap-01/record.json",
+  "scope": "Evidence migration and governance proposal; no claim promotion",
+  "claim_promotion": 0,
+  "review": "OPEN",
+  "integration": "PENDING"
+}

@@ -1,0 +1,22 @@
+name: Evidence integrity
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify capture manifests
+        run: python3 scripts/validate.py
+      - name: Check append-only evidence against PR base
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/validate.py --base "$BASE_SHA"
+      - name: Integrity tests
+        run: python3 -m unittest discover -s tests -v

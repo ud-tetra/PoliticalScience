@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "session": "20261217-gia-bootstrap-01",
+  "task": "BOOTSTRAP-GIA",
+  "role": "CONSTRUCTOR",
+  "runtime": "ChatGPT (connector write + local compute; not independent reviewer)",
+  "base_revision": "2647387513c401bdc74692dba11a637b47f21877",
+  "work_branch": "bootstrap/gia-v0.6-20261217",
+  "claim_ref": "refs/heads/claims/BOOTSTRAP-GIA",
+  "claim_sha": "4aba04f0e9af0ddf2f11f67c0a800aa7242a5e38",
+  "target_exposure": "TARGET_EXPOSED",
+  "status": "CONSTRUCTOR_READY_FOR_INDEPENDENT_REVIEW",
+  "scope": "Initial repository bootstrap and migration only",
+  "checks": [
+    {
+      "command": "python3 scripts/validate.py",
+      "result": {
+        "verdict": "PASS_SCOPED",
+        "captures": 1,
+        "files": 35,
+        "zip_packages": 4,
+        "zip_manifest_members": 34,
+        "events": 1,
+        "append_only_base_check": "NOT_RUN_NO_BASE",
+        "scope": "byte integrity and structural consistency, not empirical claims or independent validation"
+      }
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "PASS_SCOPED 4/4"
+    },
+    {
+      "command": "GitHub Actions",
+      "result": "NOT_RUN at constructor staging; evaluate after PR submission"
+    },
+    {
+      "command": "Independent empirical replication",
+      "result": "NOT_RUN; no independent reviewer"
+    }
+  ],
+  "upstream_workflow_blob_shas": {
+    "UD/AGENTS.md": "8690198df1882a36dc247323e6e4c99faab7a395",
+    "UD/CONTRIBUTING.md": "90e9ffa518e37cc1ce8d254bc55113d10056b0dc",
+    "UD-Physics/AGENTS.md": "576db06732e1d3fbf11f2a9b35a058aa6175b742",
+    "UD-Physics/BOOTLOADER.md": "030d9eff8910fb69d9f972bc3f08f1c33a63ff3a",
+    "UD-Physics/docs/CONCURRENCY.md": "44e48b4773220e2027a32c68bc761bcbc75c7069",
+    "UD-Physics/docs/ARTIFACTS.md": "82da09b2c2df66e6a8ddbf16bd25db02d916477f",
+    "UD-Physics/CONTRIBUTING.md": "130d896fe0806dab5a646832c20a4920a6e92739"
+  },
+  "next_action": "Independent reviewer audit exact PR head; human-authorized integration; claim closure; then P100.4",
+  "claim_promotion": 0
+}

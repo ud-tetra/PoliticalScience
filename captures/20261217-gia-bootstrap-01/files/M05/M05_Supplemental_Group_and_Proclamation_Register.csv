@@ -1,0 +1,11 @@
+president,date,category,known_pardon_beneficiaries,known_commutation_beneficiaries,scope_or_gap,accounting,source_url
+Ford,1974-09-16,conditional_clemency_program,,,Presidential Clemency Board; program participants not covered by OPA totals,SEPARATE_UNKNOWN,https://www.fordlibrarymuseum.gov/digital-research-room/finding-aids/robert-horn-papers-1974-75
+Carter,1977-01-21,categorical_pardon,,,Vietnam-era selective service offenses; exact total not acquired,SEPARATE_UNKNOWN,https://www.justice.gov/pardon/apply-clemency
+Biden,2022-10-06,categorical_pardon,,,Simple marijuana possession; exact beneficiary count not acquired,SEPARATE_UNKNOWN,https://www.justice.gov/pardon/apply-clemency
+Biden,2023-12-22,categorical_pardon,,,Expanded marijuana proclamation; may overlap earlier proclamation,SEPARATE_UNKNOWN,https://www.justice.gov/pardon/apply-clemency
+Biden,2024-06-26,categorical_pardon,,,Former Article 125 military convictions; exact beneficiary count not acquired,SEPARATE_UNKNOWN,https://www.justice.gov/pardon/apply-clemency
+Biden,2024-12-12,numeric_group_warrants,39,1499,Published DOJ counts; included in list-scope extraction,DO_NOT_ADD_AGAIN,https://www.justice.gov/archives/opa/pr/clemency-recipient-list-3
+Biden,2025-01-17,numeric_group_warrants,,2490,Published DOJ aggregate; included in list-scope extraction,DO_NOT_ADD_AGAIN,https://www.justice.gov/pardon/commutations-granted-president-joseph-biden-2021-2025
+Biden,2025-01-19,categorical_pardon,,,Committee members staff and witnesses; unknown total,ALREADY_LINKED_UNKNOWN,https://www.justice.gov/pardon/pardons-granted-president-joseph-biden-2021-2025
+Trump II,2025-01-20,mixed_proclamation,,14,Named commutations and categorical pardons; number of pardon beneficiaries not independently counted; dismissals not clemency,SEPARATE_DO_NOT_ADD_TO_LIST_BASELINE,https://www.whitehouse.gov/presidential-actions/2025/01/granting-pardons-and-commutation-of-sentences-for-certain-offenses-relating-to-the-events-at-or-near-the-united-states-capitol-on-january-6-2021/
+Trump II,2025-11-07,categorical_pardon,,,2020 presidential-election proclamation; beneficiary total not independently counted,ALREADY_LINKED_UNKNOWN,https://www.justice.gov/pardon/media/1420861/dl?inline
